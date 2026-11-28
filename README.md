@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | **Question Maker ID** | IT24030 (Md Kobir Hosen) |
-| **Solver ID** | IT24001 |
-| **Course** | Software Engineering – Software Design |
+| **Solver ID** | IT24001 (Swapnil Nag Swachha) |
+| **Course** | Software Engineering and Project Management |
 | **Full Marks** | 40 |
 
 ---
